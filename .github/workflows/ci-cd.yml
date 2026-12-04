@@ -34,7 +34,7 @@ jobs:
           flake8 app.py tests/test_app.py --max-line-length=120
 
       - name: Run automated tests
-        run: pytest -v
+        run: python -m pytest -v
 
       - name: Verify Docker image build
         run: docker build -t churn-api-ci:test .
